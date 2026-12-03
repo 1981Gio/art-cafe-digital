@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#171715">
+<meta name="description" content="Il menu digitale di Art Cafè L'Aquila">
+<title>Art Cafè L'Aquila | Il Nostro Menù</title>
+<style>
+:root{--bg:#171715;--panel:#22221f;--gold:#e7bd43;--gold-light:#f7d982;--cream:#f6f0df;--muted:#b9b3a5;--line:rgba(231,189,67,.28)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at top,#353126 0%,transparent 48%),var(--bg);color:var(--cream);font-family:system-ui,-apple-system,sans-serif}
+header{text-align:center;padding:38px 18px 26px;border-bottom:1px solid var(--line)}
+.logo-mark{color:var(--gold);font-size:35px;line-height:1}
+.brand{color:var(--gold-light);font-family:Georgia,serif;font-size:clamp(29px,8vw,43px);margin:12px 0 3px;letter-spacing:1px}
+.subtitle{font-family:Georgia,serif;font-style:italic;font-size:clamp(30px,8vw,45px);color:white;margin:0}
+.italian-line{width:150px;height:4px;margin:16px auto;background:linear-gradient(90deg,#159447 0 33%,white 33% 66%,#e33c35 66%);border-radius:5px}
+.tagline{color:var(--muted);font-size:12px;letter-spacing:3px;text-transform:uppercase}
+main{max-width:760px;margin:auto;padding:22px 15px 50px}
+.intro{text-align:center;color:var(--muted);font-size:14px;margin:0 0 22px}
+.search{width:100%;padding:14px 17px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:white;font-size:16px;outline:none;margin-bottom:17px}
+.search:focus{border-color:var(--gold)}
+nav{display:flex;gap:8px;overflow-x:auto;padding:2px 0 15px;scrollbar-width:none;position:sticky;top:0;z-index:5;background:rgba(23,23,21,.96)}
+nav::-webkit-scrollbar{display:none}nav a{white-space:nowrap;text-decoration:none;color:var(--cream);border:1px solid var(--line);border-radius:30px;padding:10px 15px;font-size:13px}
+nav a:hover,nav a:focus{background:var(--gold);color:#171715}
+.section{margin:15px 0 28px;scroll-margin-top:75px}
+.section-title{display:flex;align-items:center;gap:12px;margin-bottom:13px;border-bottom:1px solid var(--line);padding-bottom:11px}
+.section-title h2{color:var(--gold);font-family:Georgia,serif;font-style:italic;font-size:27px;margin:0}
+.section-title span{font-size:23px}
+.dish{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;padding:13px 4px;border-bottom:1px dotted rgba(255,255,255,.19)}
+.dish:last-child{border-bottom:none}.dish-info{flex:1;min-width:0}
+.dish-name{font-weight:650;font-size:15px;line-height:1.4}
+.price{color:var(--gold-light);font-weight:750;white-space:nowrap;font-size:16px}
+.unit{display:block;font-size:10px;font-weight:400;color:var(--muted);text-align:right}
+.allergen-button{display:inline-block;margin-top:5px;border:0;padding:3px 0;color:var(--muted);background:none;text-decoration:underline;font-size:11px;cursor:pointer}
+.allergen-info{display:none;color:var(--muted);font-size:12px;line-height:1.5;padding:7px 10px;margin-top:5px;background:#2b2922;border-left:2px solid var(--gold);border-radius:4px}
+.allergen-info.open{display:block}
+.notice{border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:15px;color:var(--muted);font-size:12px;line-height:1.6;margin-top:30px}
+.notice strong{color:var(--gold-light)}
+footer{text-align:center;padding:26px 15px 38px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}
+footer strong{display:block;color:var(--gold);font-family:Georgia,serif;font-size:21px;margin-bottom:6px}
+.hidden{display:none!important}
+</style>
+</head>
+<body>
+<header>
+<div class="logo-mark">✦</div>
+<h1 class="brand">Art Cafè L'Aquila</h1>
+<p class="subtitle">Il Nostro Menù</p>
+<div class="italian-line"></div>
+<div class="tagline">Tradizione · Gusto · Passione</div>
+</header>
+<main>
+<p class="intro">Scopri le nostre proposte e scegli il tuo piatto preferito.</p>
+<input class="search" id="search" type="search" placeholder="Cerca un piatto..." aria-label="Cerca un piatto">
+<nav aria-label="Categorie del menu">
+<a href="#primi">Primi</a><a href="#secondi">Secondi</a><a href="#contorni">Contorni</a><a href="#taglieri">Taglieri e sfizi</a>
+</nav>
+<div id="menu">
+<section class="section" id="primi">
+<div class="section-title"><span>🍝</span><h2>Primi Piatti</h2></div><div class="dishes">
+<article class="dish"><div class="dish-info"><div class="dish-name">Cannelloni al ragù</div><button class="allergen-button">Allergeni e informazioni</button><div class="allergen-info">Chiedi al personale la scheda allergeni del prodotto.</div></div><div class="price">€ 9,00</div></article>
+<article class="dish"><div class="dish-info"><div class="dish-name">Crespelle ai formaggi</div><button class="allergen-button">Allergeni e informazioni</button><div class="allergen-info">Chiedi al personale la scheda allergeni del prodotto.</div></div><div class="price">€ 10,00</div></article>
+<article class="dish"><div class="dish-info"><div class="dish-name">Timballo al ragù</div><button class="allergen-button">Allergeni e informazioni</button><div class="allergen-info">Chiedi al personale la scheda allergeni del prodotto.</div></div><div class="price">€ 9,00</div></article>
+<article class="dish"><div class="dish-info"><div class="dish-name">Timballo ortolana</div><button class="allergen-button">Allergeni e informazioni</button><div class="allergen-info">Chiedi al personale la scheda allergeni del prodotto.</div></div><div class="price">€ 9,00</div></article>
+<article class="dish"><div class="dish-info"><div class="dish-name">Timballo zucca e salsiccia</div><button class="allergen-button">Allergeni e informazioni</button><div class="allergen-info">Chiedi al personale la scheda allergeni del prodotto.</div></div><div class="price">€ 10,00</div></article>
+<article class="dish"><div class="dish-info"><div class="dish-name">Zuppa di ceci</div><button class="allergen-button">Allergeni e informazioni</button><div class="allergen-info">Chiedi al personale la scheda allergeni del prodotto.</div></div><div class="price">€ 9,00</div></article>
+<article class="dish"><div class="dish-info"><div class="dish-name">Zuppa di lenticchie e castagne</div><button class="allergen-button">Allergeni e informazioni</button><div class="allergen-info">Chiedi al personale la scheda allergeni del prodotto.</div></div><div class="price">€ 9,00</div></article>
+<article class="dish"><div class="dish-info"><div class="dish-name">Zuppa di patate con fagioli</div><button class="allergen-button">Allergeni e informazioni</button><div class="allergen-info">Chiedi al personale la scheda allergeni del prodotto.</div></div><div class="price">€ 9,00</div></article>
+<article class="dish"><div class="dish-info"><div class="dish-name">Polenta al sugo con pancetta e salsiccia</div><button class="allergen-button">Allergeni e informazioni</button><div class="allergen-info">Chiedi al personale la scheda allergeni del prodotto.</div></div><div class="price">€ 10,00</div></article>
+<article class="dish"><div class="dish-info"><div class="dish-name">Polenta con broccoli</div><button class="allergen-button">Allergeni e informazioni</button><div class="allergen-info">Chiedi al personale la scheda allergeni del prodotto.</div></div><div class="price">€ 10,00</div></article>
+</div></section>
+<section class="section" id="secondi">
+<div class="section-title"><span>🍗</span><h2>Secondi Piatti</h2></div><div class="dishes">
+<article class="dish"><div class="dish-info"><div class="dish-name">Faraona farcita</div><button class="allergen-button">Allergeni e informazioni</button><div class="allergen-info">Chiedi al personale la scheda allergeni del prodotto.</div></div><div class="price">€ 12,00</div></article>
+<article class="dish"><div class="dish-info"><div class="dish-name">Gulasch di manzo al vino rosso</div><button class="allergen-button">Allergeni e informazioni</button><div class="allergen-info">Chiedi al personale la scheda allergeni del prodotto.</div></div><div class="price">€ 18,00</div></article>
+<article class="dish"><div class="dish-info"><div class="dish-name">Pecora alla callara</div><button class="allergen-button">Allergeni e informazioni</button><div class="allergen-info">Chiedi al personale la scheda allergeni del prodotto.</div></div><div class="price">€ 12,00</div></article>
+<article class="dish"><div class="dish-info"><div class="dish-name">Rollè di tacchino e maiale</div><button class="allergen-button">Allergeni e informazioni</button><div class="allergen-info">Chiedi al personale la scheda allergeni del prodotto.</div></div><div class="price">€ 9,00</div></article>
+<article class="dish"><div class="dish-info"><div class="dish-name">Tacchino alle castagne</div><button class="allergen-button">Allergeni e informazioni</button><div class="allergen-info">Chiedi al personale la scheda allergeni del prodotto.</div></div><div class="price">€ 12,00</div></article>
+<article class="dish"><div class="dish-info"><div class="dish-name">Pallotte cacio e ova</div><button class="allergen-button">Allergeni e informazioni</button><div class="allergen-info">Chiedi al personale la scheda allergeni del prodotto.</div></div><div class="price">€ 9,00</div></article>
+<article class="dish"><div class="dish-info"><div class="dish-name">Polpette Teramane</div><button class="allergen-button">Allergeni e informazioni</button><div class="allergen-info">Chiedi al personale la scheda allergeni del prodotto.</div></div><div class="price">€ 9,00</div></article>
+</div></section>
+<section class="section" id="contorni">
+<div class="section-title"><span>🥗</span><h2>Contorni</h2></div><div class="dishes">
+<article class="dish"><div class="dish-info"><div class="dish-name">Patate al forno</div><button class="allergen-button">Allergeni e informazioni</button><div class="allergen-info">Chiedi al personale la scheda allergeni del prodotto.</div></div><div class="price">€ 7,00</div></article>
+<article class="dish"><div class="dish-info"><div class="dish-name">Verdure grigliate</div><button class="allergen-button">Allergeni e informazioni</button><div class="allergen-info">Chiedi al personale la scheda allergeni del prodotto.</div></div><div class="price">€ 7,00</div></article>
+<article class="dish"><div class="dish-info"><div class="dish-name">Scarola alle olive</div><button class="allergen-button">Allergeni e informazioni</button><div class="allergen-info">Chiedi al personale la scheda allergeni del prodotto.</div></div><div class="price">€ 10,00</div></article>
+<article class="dish"><div class="dish-info"><div class="dish-name">Porcini trifolati</div><button class="allergen-button">Allergeni e informazioni</button><div class="allergen-info">Chiedi al personale la scheda allergeni del prodotto.</div></div><div class="price">€ 15,00</div></article>
+<article class="dish"><div class="dish-info"><div class="dish-name">Pomodorini gialli semisecchi</div><button class="allergen-button">Allergeni e informazioni</button><div class="allergen-info">Chiedi al personale la scheda allergeni del prodotto.</div></div><div class="price">€ 15,00</div></article>
+</div></section>
+<section class="section" id="taglieri">
+<div class="section-title"><span>🧀</span><h2>Taglieri e Sfizi</h2></div><div class="dishes">
+<article class="dish"><div class="dish-info"><div class="dish-name">Tagliere misto</div><button class="allergen-button">Allergeni e informazioni</button><div class="allergen-info">Chiedi al personale la scheda allergeni del prodotto.</div></div><div class="price">€ 10,00<span class="unit">a persona</span></div></article>
+<article class="dish"><div class="dish-info"><div class="dish-name">Prosciutto e mozzarella</div><button class="allergen-button">Allergeni e informazioni</button><div class="allergen-info">Chiedi al personale la scheda allergeni del prodotto.</div></div><div class="price">€ 10,00</div></article>
+<article class="dish"><div class="dish-info"><div class="dish-name">Prosciutto porchettato</div><button class="allergen-button">Allergeni e informazioni</button><div class="allergen-info">Chiedi al personale la scheda allergeni del prodotto.</div></div><div class="price">€ 9,00</div></article>
+<article class="dish"><div class="dish-info"><div class="dish-name">Carpaccio di carciofi</div><button class="allergen-button">Allergeni e informazioni</button><div class="allergen-info">Chiedi al personale la scheda allergeni del prodotto.</div></div><div class="price">€ 15,00</div></article>
+</div></section>
+</div>
+<div class="notice"><strong>Informazioni sugli allergeni</strong><br>Per conoscere gli allergeni presenti nei singoli piatti e ricevere informazioni su ingredienti e possibili contaminazioni, rivolgersi al personale. Le informazioni devono essere verificate sulla documentazione aggiornata del locale.</div>
+</main>
+<footer><strong>Art Cafè L'Aquila</strong>Il piacere della buona cucina.<br><span>Grazie per averci scelto.</span></footer>
+<script>
+const search=document.getElementById("search");
+const dishes=document.querySelectorAll(".dish");
+const sections=document.querySelectorAll(".section");
+search.addEventListener("input",()=>{
+ const value=search.value.toLowerCase().trim();
+ dishes.forEach(dish=>{
+  const name=dish.querySelector(".dish-name").textContent.toLowerCase();
+  dish.classList.toggle("hidden",!name.includes(value));
+ });
+ sections.forEach(section=>{
+  const visible=[...section.querySelectorAll(".dish")].some(dish=>!dish.classList.contains("hidden"));
+  section.classList.toggle("hidden",!visible);
+ });
+});
+document.querySelectorAll(".allergen-button").forEach(button=>{
+ button.addEventListener("click",()=>{
+  const info=button.nextElementSibling;
+  info.classList.toggle("open");
+  button.textContent=info.classList.contains("open")?"Chiudi informazioni":"Allergeni e informazioni";
+ });
+});
+</script>
+</body>
+</html>
